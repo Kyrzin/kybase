@@ -1,5 +1,11 @@
 # Changelog
 
+## Kybase 1.5.4
+
+### Security
+- Importing a crafted Word document can no longer stall the server.
+- Updated Next.js and other dependencies with security fixes.
+
 ## Kybase 1.5.3
 
 ### Security

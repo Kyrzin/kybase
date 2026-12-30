@@ -1,6 +1,6 @@
 {
   "name": "kybase",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "private": true,
   "license": "AGPL-3.0-only",
   "scripts": {
@@ -20,9 +20,9 @@
     "graphology-layout-forceatlas2": "0.10.1",
     "graphology-layout-noverlap": "0.4.2",
     "jszip": "^3.10.1",
-    "mammoth": "^1.12.1",
+    "mammoth": "^1.12.3",
     "markdown-it": "14.3.3",
-    "next": "^16.4.3",
+    "next": "^16.4.6",
     "pdfjs-dist": "^6.2.108",
     "pg": "^8.16.3",
     "react": "19.2.4",
@@ -42,7 +42,7 @@
     "@types/turndown": "^5.0.6",
     "dotenv": "^17.4.2",
     "eslint": "^9",
-    "eslint-config-next": "^16.4.3",
+    "eslint-config-next": "^16.4.6",
     "graphology-types": "0.24.8",
     "tailwindcss": "^4",
     "tsx": "^4.22.3",
